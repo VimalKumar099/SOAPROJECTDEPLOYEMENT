@@ -1,0 +1,5 @@
+package com.bytevault.order.entity;
+
+public class ProductShare {
+
+}

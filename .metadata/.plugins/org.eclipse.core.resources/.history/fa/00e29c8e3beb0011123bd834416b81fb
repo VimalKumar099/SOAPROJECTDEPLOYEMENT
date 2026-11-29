@@ -1,0 +1,5 @@
+package com.bytevault.order.service;
+
+public class ProductShareService {
+
+}
